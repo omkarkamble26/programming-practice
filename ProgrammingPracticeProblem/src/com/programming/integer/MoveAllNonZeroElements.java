@@ -5,8 +5,6 @@ import java.util.Arrays;
 public class MoveAllNonZeroElements {
 
 	public static void main(String[] args) {
-		// TODO Auto-generated method stub
-
 		int[] nums = { 0, 1, 0, 3, 12, 89, 234, 0, 0, 987, 23400, 0, 234, 0, 8, 8900, 0, 0 };
 		MoveAllNonZeroElementsStart(nums);
 		MoveAllNonZeroElementsEnd(nums);
